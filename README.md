@@ -43,7 +43,7 @@ npm run seed:admin
 npm run dev
 ```
 
-The API listens at `http://localhost:5000`; its routes are under `/api`.
+The local API listens at `http://localhost:5000`; its routes are under `/api`.
 
 ### 3. Start the frontend
 
@@ -55,7 +55,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173/login](http://localhost:5173/login). The frontend defaults to `http://localhost:5000/api`; to change it, create `frontend/.env` from `frontend/.env.example` and set `VITE_API_BASE_URL`.
+Open [http://localhost:5173/login](http://localhost:5173/login). The frontend defaults to the deployed API at `https://storeratingapp-j6td.onrender.com/api`. To use a local backend instead, set `VITE_API_BASE_URL=http://localhost:5000/api` in `frontend/.env`.
 
 ## Role access
 
